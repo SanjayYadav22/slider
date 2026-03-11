@@ -1,0 +1,127 @@
+.empty{
+text-align:center;
+margin-top:40px;
+font-size:18px;
+}
+
+body{
+background:#f3f4f6;
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.app{
+width:420px;
+margin:60px auto;
+}
+
+/* TOGGLE */
+
+.toggle{
+display:flex;
+background:#e9eaee;
+padding:6px;
+border-radius:30px;
+margin-bottom:25px;
+}
+
+.toggle button{
+flex:1;
+border:none;
+background:transparent;
+padding:10px 0;
+border-radius:20px;
+cursor:pointer;
+font-weight:500;
+color:#6b7280;
+}
+
+.toggle button.active{
+background:#2f5bea;
+color:white;
+box-shadow:0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* DROPDOWN */
+
+.dropdown{
+width:100%;
+padding:14px 16px;
+border-radius:10px;
+border:1px solid #d1d5db;
+margin-bottom:18px;
+font-size:15px;
+background:white;
+}
+
+.dropdown option {
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+/* STRATEGY LIST */
+
+.strategy-list{
+display:flex;
+flex-direction:column;
+gap:16px;
+}
+
+/* CARD */
+
+.strategy-card{
+background:white;
+border-radius:12px;
+padding:18px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 8px rgba(0,0,0,0.08);
+font-size:16px;
+}
+
+.count{
+color:#6b7280;
+font-size:14px;
+}
+
+.dropdown-wrapper{
+  width:92%;
+}
+
+.dropdown{
+  position:relative;
+}
+
+.selected{
+  padding:4px 14px;
+  /* border:1px solid #ddd; */
+  border-radius:8px;
+  cursor:pointer;
+  /* background:white; */
+}
+
+.menu{
+  list-style:none;
+  margin:4px -13px;
+  padding:0px 13px;
+  margin-top: -13px;
+  /* border:1px solid #ddd; */
+  border-radius:8px;
+  /* background:white; */
+  /* position:absolute; */
+  width:110%;
+}
+
+.menu li{
+  padding:15px 14px;
+  cursor:pointer;
+  border: 1px solid #d1d5db;
+  background: white;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.menu li:hover{
+  background:#f3f3f3;
+}
+
